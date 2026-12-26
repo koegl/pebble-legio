@@ -1,0 +1,16 @@
+{
+  "name": "Pebble Legion",
+  "short_name": "Pebbles",
+  "description": "Grow a pebble army through number gates and win the clash.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2f7d5b",
+  "theme_color": "#2f7d5b",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

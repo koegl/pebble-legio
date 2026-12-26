@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Pebble Legion">
+  <meta name="theme-color" content="#2f7d5b">
+  <title>Pebble Legion</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud" class="hidden">
+    <div class="pill" id="hud-level">Level 1</div>
+    <div class="pill" id="hud-coins">0</div>
+  </div>
+
+  <div id="menu" class="screen">
+    <h1>Pebble<br>Legion</h1>
+    <p class="sub">Grow your pebble army. Pick the right gates. Win the clash.</p>
+    <div class="stats">
+      <span id="menu-level">Level 1</span> · <span id="menu-coins">0</span> coins
+    </div>
+    <button id="btn-play" class="big">Play</button>
+    <p class="hint">Drag left and right to steer.</p>
+  </div>
+
+  <div id="result" class="screen hidden">
+    <h2 id="result-title">Victory!</h2>
+    <p id="result-text"></p>
+    <p class="reward" id="result-coins"></p>
+    <button id="btn-next" class="big">Next level</button>
+    <div class="upgrades">
+      <button id="up-start" class="up">
+        <b>Recruits</b><span class="up-desc" id="up-start-desc"></span><span class="cost" id="up-start-cost"></span>
+      </button>
+      <button id="up-mult" class="up">
+        <b>Treasure</b><span class="up-desc" id="up-mult-desc"></span><span class="cost" id="up-mult-cost"></span>
+      </button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => navigator.serviceWorker.register("sw.js"));
+    }
+  </script>
+</body>
+</html>
